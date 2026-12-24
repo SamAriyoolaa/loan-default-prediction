@@ -1,0 +1,21 @@
+{
+  "Logistic Regression": {
+    "model__C": 0.1,
+    "model__l1_ratio": 1.0
+  },
+  "Random Forest": {
+    "model__max_depth": null,
+    "model__max_features": 0.2,
+    "model__min_samples_leaf": 62
+  },
+  "XGBoost": {
+    "model__colsample_bytree": 0.4035331526098587,
+    "model__learning_rate": 0.010545384637703189,
+    "model__max_depth": 4,
+    "model__min_child_weight": 27,
+    "model__n_estimators": 710,
+    "model__reg_lambda": 0.8364645453054501,
+    "model__subsample": 0.7168578594140873
+  },
+  "Stacking (LR + RF + XGBoost)": {}
+}

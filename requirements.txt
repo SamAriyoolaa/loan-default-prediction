@@ -1,0 +1,20 @@
+# Pinned versions used to produce the reported results (Python 3.10+).
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+xgboost==3.4.1
+statsmodels==0.15.0
+scipy==1.18.1
+matplotlib==3.11.2
+seaborn==0.13.2
+joblib==1.6.0
+# shared EDA, evaluation and I/O helpers (https://github.com/SamAriyoolaa/ml-toolkit)
+mltoolkit @ git+https://github.com/SamAriyoolaa/ml-toolkit.git@v0.1.0
+pytest==9.1.1
+# notebook
+jupyter==1.1.1
+nbformat==5.11.1
+nbconvert==7.17.2
+ipykernel==7.4.0
+pyreadr==0.5.9

@@ -1,0 +1,40 @@
+== Logistic Regression (threshold 0.5363) ==
+              precision    recall  f1-score   support
+
+  fully paid      0.907     0.716     0.800     17277
+     default      0.230     0.537     0.322      2723
+
+    accuracy                          0.692     20000
+   macro avg      0.569     0.626     0.561     20000
+weighted avg      0.815     0.692     0.735     20000
+
+== Random Forest (threshold 0.5014) ==
+              precision    recall  f1-score   support
+
+  fully paid      0.908     0.704     0.793     17277
+     default      0.226     0.548     0.320      2723
+
+    accuracy                          0.683     20000
+   macro avg      0.567     0.626     0.557     20000
+weighted avg      0.815     0.683     0.729     20000
+
+== XGBoost (threshold 0.5425) ==
+              precision    recall  f1-score   support
+
+  fully paid      0.908     0.721     0.804     17277
+     default      0.232     0.535     0.324      2723
+
+    accuracy                          0.696     20000
+   macro avg      0.570     0.628     0.564     20000
+weighted avg      0.816     0.696     0.738     20000
+
+== Stacking (LR + RF + XGBoost) (threshold 0.5560) ==
+              precision    recall  f1-score   support
+
+  fully paid      0.907     0.731     0.810     17277
+     default      0.236     0.526     0.325      2723
+
+    accuracy                          0.703     20000
+   macro avg      0.571     0.628     0.568     20000
+weighted avg      0.816     0.703     0.744     20000
+

@@ -1,0 +1,14 @@
+# data (downloaded by `python -m src.data --download`)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+# python
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+# smoke-run outputs
+reports/quick/

@@ -1,0 +1,367 @@
+{
+  "selected_model": "Logistic Regression",
+  "metadata": {
+    "project": "loan-default",
+    "model_name": "Logistic Regression",
+    "threshold": 0.5363141280882276,
+    "threshold_objective": "f1",
+    "primary_metric": "f1",
+    "positive_label": "default",
+    "schema": {
+      "numeric": {
+        "loan_amnt": {
+          "min": 500.0,
+          "max": 35000.0
+        },
+        "term": {
+          "min": 36.0,
+          "max": 60.0
+        },
+        "int_rate": {
+          "min": 0.0542,
+          "max": 0.2583
+        },
+        "installment": {
+          "min": 16.25,
+          "max": 1406.45
+        },
+        "annual_inc": {
+          "min": 4200.0,
+          "max": 6100000.0
+        },
+        "dti": {
+          "min": 0.0,
+          "max": 34.99
+        },
+        "delinq_2yrs": {
+          "min": 0.0,
+          "max": 29.0
+        },
+        "inq_last_6mths": {
+          "min": 0.0,
+          "max": 8.0
+        },
+        "mths_since_last_delinq": {
+          "min": 1.0,
+          "max": 148.0
+        },
+        "mths_since_last_record": {
+          "min": 1.0,
+          "max": 120.0
+        },
+        "open_acc": {
+          "min": 0.0,
+          "max": 50.0
+        },
+        "pub_rec": {
+          "min": 0.0,
+          "max": 54.0
+        },
+        "revol_bal": {
+          "min": 0.0,
+          "max": 1746716.0
+        },
+        "revol_util": {
+          "min": 0.0,
+          "max": 1.225
+        },
+        "total_acc": {
+          "min": 2.0,
+          "max": 105.0
+        },
+        "mort_acc": {
+          "min": 0.0,
+          "max": 31.0
+        },
+        "pub_rec_bankruptcies": {
+          "min": 0.0,
+          "max": 8.0
+        }
+      },
+      "categorical": {
+        "sub_grade": [
+          "A1",
+          "A2",
+          "A3",
+          "A4",
+          "A5",
+          "B1",
+          "B2",
+          "B3",
+          "B4",
+          "B5",
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "D1",
+          "D2",
+          "D3",
+          "D4",
+          "D5",
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "F1",
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "G1",
+          "G2",
+          "G3",
+          "G4",
+          "G5"
+        ],
+        "emp_length": [
+          "1 year",
+          "10+ years",
+          "2 years",
+          "3 years",
+          "4 years",
+          "5 years",
+          "6 years",
+          "7 years",
+          "8 years",
+          "9 years",
+          "< 1 year"
+        ],
+        "home_ownership": [
+          "MORTGAGE",
+          "NONE",
+          "OTHER",
+          "OWN",
+          "RENT"
+        ],
+        "verification_status": [
+          "Not Verified",
+          "Source Verified",
+          "Verified"
+        ],
+        "purpose": [
+          "car",
+          "credit_card",
+          "debt_consolidation",
+          "educational",
+          "home_improvement",
+          "house",
+          "major_purchase",
+          "medical",
+          "moving",
+          "other",
+          "renewable_energy",
+          "small_business",
+          "vacation",
+          "wedding"
+        ],
+        "addr_state": [
+          "AK",
+          "AL",
+          "AR",
+          "AZ",
+          "CA",
+          "CO",
+          "CT",
+          "DC",
+          "DE",
+          "FL",
+          "GA",
+          "HI",
+          "IA",
+          "ID",
+          "IL",
+          "IN",
+          "KS",
+          "KY",
+          "LA",
+          "MA",
+          "MD",
+          "MI",
+          "MN",
+          "MO",
+          "MS",
+          "MT",
+          "NC",
+          "NE",
+          "NH",
+          "NJ",
+          "NM",
+          "NV",
+          "NY",
+          "OH",
+          "OK",
+          "OR",
+          "PA",
+          "RI",
+          "SC",
+          "SD",
+          "TN",
+          "TX",
+          "UT",
+          "VA",
+          "VT",
+          "WA",
+          "WI",
+          "WV",
+          "WY"
+        ],
+        "initial_list_status": [
+          "f",
+          "w"
+        ]
+      },
+      "required": [
+        "loan_amnt",
+        "term",
+        "int_rate",
+        "annual_inc",
+        "dti",
+        "sub_grade"
+      ],
+      "dates": [
+        "issue_d",
+        "earliest_cr_line"
+      ],
+      "text": [
+        "emp_title"
+      ]
+    },
+    "test_metrics": {
+      "threshold": 0.5363141280882276,
+      "accuracy": 0.69165,
+      "balanced_accuracy": 0.6264732431873972,
+      "precision": 0.2295854271356784,
+      "recall": 0.536907822254866,
+      "f1": 0.3216367836321637,
+      "f2": 0.4235225955967555,
+      "roc_auc": 0.684270944044514,
+      "pr_auc": 0.2580134686824832
+    },
+    "trained_at": "2026-11-29T21:19:09+00:00",
+    "random_state": 42,
+    "n_train": 80000,
+    "n_test": 20000,
+    "quick_mode": false,
+    "versions": {
+      "python": "3.13.18",
+      "scikit-learn": "1.9.1",
+      "pandas": "3.0.5"
+    }
+  },
+  "learning_curves": {
+    "Logistic Regression": {
+      "train_size": [
+        2666,
+        8666,
+        14666,
+        20666,
+        26666
+      ],
+      "train_mean": [
+        0.2816,
+        0.2621,
+        0.2619,
+        0.2595,
+        0.2537
+      ],
+      "train_std": [
+        0.004,
+        0.0044,
+        0.0054,
+        0.0024,
+        0.0015
+      ],
+      "val_mean": [
+        0.2386,
+        0.2434,
+        0.2468,
+        0.2472,
+        0.2473
+      ],
+      "val_std": [
+        0.006,
+        0.0053,
+        0.0048,
+        0.0039,
+        0.0035
+      ]
+    },
+    "XGBoost": {
+      "train_size": [
+        2666,
+        8666,
+        14666,
+        20666,
+        26666
+      ],
+      "train_mean": [
+        0.6094,
+        0.4232,
+        0.3737,
+        0.3477,
+        0.3247
+      ],
+      "train_std": [
+        0.0027,
+        0.0019,
+        0.0079,
+        0.0031,
+        0.0014
+      ],
+      "val_mean": [
+        0.2235,
+        0.2353,
+        0.2405,
+        0.2447,
+        0.2454
+      ],
+      "val_std": [
+        0.0023,
+        0.0016,
+        0.0027,
+        0.0023,
+        0.0038
+      ]
+    },
+    "Random Forest": {
+      "train_size": [
+        2666,
+        8666,
+        14666,
+        20666,
+        26666
+      ],
+      "train_mean": [
+        0.3381,
+        0.329,
+        0.327,
+        0.3257,
+        0.321
+      ],
+      "train_std": [
+        0.0086,
+        0.0066,
+        0.0055,
+        0.0031,
+        0.0017
+      ],
+      "val_mean": [
+        0.2311,
+        0.2413,
+        0.2419,
+        0.2422,
+        0.243
+      ],
+      "val_std": [
+        0.0034,
+        0.0041,
+        0.0062,
+        0.003,
+        0.0056
+      ]
+    }
+  }
+}
